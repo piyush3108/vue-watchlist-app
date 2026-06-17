@@ -1,9 +1,9 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
 const routes = [
-{ path: '/dashboard', component: Dashboard, meta: { requiresAuth: true } },
-{ path: '/portfolio', component: Portfolio, meta: { requiresAuth: true } },
-{ path: '/admin', component: Admin, meta: { requiresAuth: true, requiresAdmin: true } }
+// { path: '/dashboard', component: Dashboard, meta: { requiresAuth: true } },
+// { path: '/portfolio', component: Portfolio, meta: { requiresAuth: true } },
+// { path: '/admin', component: Admin, meta: { requiresAuth: true, requiresAdmin: true } }
 ]
 
 const router = createRouter({
